@@ -1,0 +1,343 @@
+{
+  "benchmark": "Official KU Leuven TOPTW Benchmark Suite (29 Solomon c100/r100/rc100 + 20 Cordeau pr01..pr20, m in {1,2,3,4} = 196 Instances)",
+  "base_instances": 49,
+  "total_problem_instances": 196,
+  "total_runs_executed": 1176,
+  "total_verified_runs": 1176,
+  "zero_violation_rate_pct": 100.0,
+  "certs_verified_on_disk": 196,
+  "ablation_arms": {
+    "greedy_profit_ratio": {
+      "count": 196,
+      "verified": 196,
+      "sum_profit": 146948,
+      "sum_kuleuven_ref": 149898,
+      "net_vs_ref": -2950,
+      "mean_pct_gap_vs_ref": 2.0235,
+      "median_pct_gap_vs_ref": 1.6506,
+      "matched_or_beat_ref": 50,
+      "exact_match_ref": 32,
+      "strict_beat_ref": 18,
+      "sp_improved_count": 0,
+      "sp_total_gain": 0,
+      "mean_pool_size": 0.0,
+      "total_ils_iters": 308523,
+      "total_replacements": 0,
+      "total_corridor_ruins": 0
+    },
+    "ils_noreplace": {
+      "count": 196,
+      "verified": 196,
+      "sum_profit": 153653,
+      "sum_kuleuven_ref": 149898,
+      "net_vs_ref": 3755,
+      "mean_pct_gap_vs_ref": -1.7233,
+      "median_pct_gap_vs_ref": -1.123,
+      "matched_or_beat_ref": 168,
+      "exact_match_ref": 45,
+      "strict_beat_ref": 123,
+      "sp_improved_count": 0,
+      "sp_total_gain": 0,
+      "mean_pool_size": 0.0,
+      "total_ils_iters": 441973,
+      "total_replacements": 0,
+      "total_corridor_ruins": 0
+    },
+    "ils_nosp": {
+      "count": 196,
+      "verified": 196,
+      "sum_profit": 154870,
+      "sum_kuleuven_ref": 149898,
+      "net_vs_ref": 4972,
+      "mean_pct_gap_vs_ref": -2.4517,
+      "median_pct_gap_vs_ref": -2.0264,
+      "matched_or_beat_ref": 184,
+      "exact_match_ref": 50,
+      "strict_beat_ref": 134,
+      "sp_improved_count": 0,
+      "sp_total_gain": 0,
+      "mean_pool_size": 0.0,
+      "total_ils_iters": 204198,
+      "total_replacements": 272925,
+      "total_corridor_ruins": 51894
+    },
+    "bw_toptw_prism": {
+      "count": 196,
+      "verified": 196,
+      "sum_profit": 154489,
+      "sum_kuleuven_ref": 149898,
+      "net_vs_ref": 4591,
+      "mean_pct_gap_vs_ref": -2.2233,
+      "median_pct_gap_vs_ref": -1.635,
+      "matched_or_beat_ref": 177,
+      "exact_match_ref": 50,
+      "strict_beat_ref": 127,
+      "sp_improved_count": 0,
+      "sp_total_gain": 0,
+      "mean_pool_size": 739.1,
+      "total_ils_iters": 145381,
+      "total_replacements": 198601,
+      "total_corridor_ruins": 37594
+    }
+  },
+  "ablation_paired": {
+    "bw_vs_greedy": {
+      "n": 196,
+      "wins": 170,
+      "ties": 24,
+      "losses": 2,
+      "total_profit_gain": 7541,
+      "mean_profit_gain": 38.474,
+      "mean_rel_gain_pct": 4.4002,
+      "wilcoxon_p": 7.826459209715397e-30
+    },
+    "bw_vs_ils_noreplace": {
+      "n": 196,
+      "wins": 90,
+      "ties": 66,
+      "losses": 40,
+      "total_profit_gain": 836,
+      "mean_profit_gain": 4.265,
+      "mean_rel_gain_pct": 0.516,
+      "wilcoxon_p": 0.00013234373405217212
+    },
+    "bw_vs_ils_nosp": {
+      "n": 196,
+      "wins": 8,
+      "ties": 130,
+      "losses": 58,
+      "total_profit_gain": -381,
+      "mean_profit_gain": -1.944,
+      "mean_rel_gain_pct": -0.2201,
+      "wilcoxon_p": 7.629206233374846e-08
+    },
+    "ils_nosp_vs_ils_noreplace": {
+      "n": 196,
+      "wins": 96,
+      "ties": 68,
+      "losses": 32,
+      "total_profit_gain": 1217,
+      "mean_profit_gain": 6.209,
+      "mean_rel_gain_pct": 0.7404,
+      "wilcoxon_p": 2.074193250309892e-08
+    }
+  },
+  "deep_arms": {
+    "ils_nosp": {
+      "count": 196,
+      "verified": 196,
+      "sum_profit": 156848,
+      "sum_kuleuven_ref": 149898,
+      "net_vs_ref": 6950,
+      "mean_pct_gap_vs_ref": -3.4136,
+      "median_pct_gap_vs_ref": -2.4697,
+      "matched_or_beat_ref": 195,
+      "exact_match_ref": 50,
+      "strict_beat_ref": 145,
+      "sp_improved_count": 0,
+      "sp_total_gain": 0,
+      "mean_pool_size": 0.0,
+      "total_ils_iters": 3112272,
+      "total_replacements": 4115013,
+      "total_corridor_ruins": 776145
+    },
+    "bw_toptw_prism": {
+      "count": 196,
+      "verified": 196,
+      "sum_profit": 156873,
+      "sum_kuleuven_ref": 149898,
+      "net_vs_ref": 6975,
+      "mean_pct_gap_vs_ref": -3.4192,
+      "median_pct_gap_vs_ref": -2.5396,
+      "matched_or_beat_ref": 195,
+      "exact_match_ref": 49,
+      "strict_beat_ref": 146,
+      "sp_improved_count": 0,
+      "sp_total_gain": 0,
+      "mean_pool_size": 5102.5,
+      "total_ils_iters": 2612170,
+      "total_replacements": 3425325,
+      "total_corridor_ruins": 652504
+    }
+  },
+  "deep_paired": {
+    "bw_vs_ils_nosp": {
+      "n": 196,
+      "wins": 21,
+      "ties": 150,
+      "losses": 25,
+      "total_profit_gain": 25,
+      "mean_profit_gain": 0.128,
+      "mean_rel_gain_pct": 0.0057,
+      "wilcoxon_p": 0.9128125089952276
+    }
+  },
+  "deep_by_m": {
+    "1": {
+      "nosp_sum_profit": 18670,
+      "bw_sum_profit": 18666,
+      "sum_ref": 18355,
+      "nosp_net_vs_ref": 315,
+      "bw_net_vs_ref": 311,
+      "bw_matched_or_beat": 49,
+      "sp_improved_count": 0,
+      "sp_total_gain": 0,
+      "vs_ils_nosp": {
+        "n": 49,
+        "wins": 1,
+        "ties": 47,
+        "losses": 1,
+        "total_profit_gain": -4,
+        "mean_profit_gain": -0.082,
+        "mean_rel_gain_pct": -0.0113,
+        "wilcoxon_p": 1.0
+      }
+    },
+    "2": {
+      "nosp_sum_profit": 34047,
+      "bw_sum_profit": 34034,
+      "sum_ref": 32769,
+      "nosp_net_vs_ref": 1278,
+      "bw_net_vs_ref": 1265,
+      "bw_matched_or_beat": 49,
+      "sp_improved_count": 0,
+      "sp_total_gain": 0,
+      "vs_ils_nosp": {
+        "n": 49,
+        "wins": 2,
+        "ties": 42,
+        "losses": 5,
+        "total_profit_gain": -13,
+        "mean_profit_gain": -0.265,
+        "mean_rel_gain_pct": -0.0233,
+        "wilcoxon_p": 0.34375
+      }
+    },
+    "3": {
+      "nosp_sum_profit": 46807,
+      "bw_sum_profit": 46786,
+      "sum_ref": 44546,
+      "nosp_net_vs_ref": 2261,
+      "bw_net_vs_ref": 2240,
+      "bw_matched_or_beat": 48,
+      "sp_improved_count": 0,
+      "sp_total_gain": 0,
+      "vs_ils_nosp": {
+        "n": 49,
+        "wins": 5,
+        "ties": 36,
+        "losses": 8,
+        "total_profit_gain": -21,
+        "mean_profit_gain": -0.429,
+        "mean_rel_gain_pct": -0.035,
+        "wilcoxon_p": 0.295166015625
+      }
+    },
+    "4": {
+      "nosp_sum_profit": 57324,
+      "bw_sum_profit": 57387,
+      "sum_ref": 54228,
+      "nosp_net_vs_ref": 3096,
+      "bw_net_vs_ref": 3159,
+      "bw_matched_or_beat": 49,
+      "sp_improved_count": 0,
+      "sp_total_gain": 0,
+      "vs_ils_nosp": {
+        "n": 49,
+        "wins": 13,
+        "ties": 25,
+        "losses": 11,
+        "total_profit_gain": 63,
+        "mean_profit_gain": 1.286,
+        "mean_rel_gain_pct": 0.0924,
+        "wilcoxon_p": 0.2647418289513145
+      }
+    }
+  },
+  "deep_by_family": {
+    "SOLOMON_C100": {
+      "instances": 36,
+      "nosp_sum_profit": 27820,
+      "bw_sum_profit": 27850,
+      "sum_ref": 27250,
+      "nosp_net_vs_ref": 570,
+      "bw_net_vs_ref": 600,
+      "bw_matched_or_beat": 36,
+      "sp_improved_count": 0,
+      "sp_total_gain": 0,
+      "vs_ils_nosp": {
+        "n": 36,
+        "wins": 3,
+        "ties": 33,
+        "losses": 0,
+        "total_profit_gain": 30,
+        "mean_profit_gain": 0.833,
+        "mean_rel_gain_pct": 0.073,
+        "wilcoxon_p": 0.25
+      }
+    },
+    "SOLOMON_R100": {
+      "instances": 48,
+      "nosp_sum_profit": 28786,
+      "bw_sum_profit": 28769,
+      "sum_ref": 28158,
+      "nosp_net_vs_ref": 628,
+      "bw_net_vs_ref": 611,
+      "bw_matched_or_beat": 47,
+      "sp_improved_count": 0,
+      "sp_total_gain": 0,
+      "vs_ils_nosp": {
+        "n": 48,
+        "wins": 1,
+        "ties": 41,
+        "losses": 6,
+        "total_profit_gain": -17,
+        "mean_profit_gain": -0.354,
+        "mean_rel_gain_pct": -0.0426,
+        "wilcoxon_p": 0.046875
+      }
+    },
+    "SOLOMON_RC100": {
+      "instances": 32,
+      "nosp_sum_profit": 19637,
+      "bw_sum_profit": 19643,
+      "sum_ref": 19231,
+      "nosp_net_vs_ref": 406,
+      "bw_net_vs_ref": 412,
+      "bw_matched_or_beat": 32,
+      "sp_improved_count": 0,
+      "sp_total_gain": 0,
+      "vs_ils_nosp": {
+        "n": 32,
+        "wins": 3,
+        "ties": 28,
+        "losses": 1,
+        "total_profit_gain": 6,
+        "mean_profit_gain": 0.188,
+        "mean_rel_gain_pct": 0.0241,
+        "wilcoxon_p": 0.625
+      }
+    },
+    "CORDEAU_PR": {
+      "instances": 80,
+      "nosp_sum_profit": 80605,
+      "bw_sum_profit": 80611,
+      "sum_ref": 75259,
+      "nosp_net_vs_ref": 5346,
+      "bw_net_vs_ref": 5352,
+      "bw_matched_or_beat": 80,
+      "sp_improved_count": 0,
+      "sp_total_gain": 0,
+      "vs_ils_nosp": {
+        "n": 80,
+        "wins": 14,
+        "ties": 48,
+        "losses": 18,
+        "total_profit_gain": 6,
+        "mean_profit_gain": 0.075,
+        "mean_rel_gain_pct": -0.003,
+        "wilcoxon_p": 0.7147853765389567
+      }
+    }
+  }
+}

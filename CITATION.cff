@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use BW-TOPTW-PRISM or these 196 verified KU Leuven TOPTW certificates, please cite this work."
+title: "BW-TOPTW-PRISM: Native C++20/OpenMP Exact O(1) Max-Shift Multi-Operator ILS, Corridor Ruin-and-Recreate, and Iterative HiGHS LP-Dual-Guided Set-Packing MIP on 196 Official KU Leuven TOPTW Benchmarks"
+authors:
+  - family-names: Coleman
+    given-names: Theo
+    affiliation: "BespokeWorks AI Ltd, Birmingham, United Kingdom"
+date-released: 2026-12-26
+license: CC-BY-4.0
+repository-code: "https://github.com/c1theo/BW-TOPTW-PRISM"
+url: "https://bespokeworks.ai"

@@ -1,0 +1,24 @@
+{
+  "instance": "c104",
+  "family": "SOLOMON_C100",
+  "scale": 10,
+  "m": 1,
+  "mode": "bw_toptw_prism",
+  "profit": 420,
+  "bks": 420,
+  "routes": [
+    [
+      16,
+      25,
+      63,
+      74,
+      58,
+      56,
+      54,
+      57,
+      46,
+      32,
+      33
+    ]
+  ]
+}

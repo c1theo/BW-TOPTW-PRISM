@@ -1,0 +1,26 @@
+{
+  "instance": "r107",
+  "family": "SOLOMON_R100",
+  "scale": 10,
+  "m": 1,
+  "mode": "bw_toptw_prism",
+  "profit": 299,
+  "bks": 299,
+  "routes": [
+    [
+      89,
+      5,
+      61,
+      86,
+      44,
+      16,
+      85,
+      59,
+      95,
+      94,
+      13,
+      58,
+      28
+    ]
+  ]
+}

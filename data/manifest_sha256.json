@@ -1,0 +1,247 @@
+{
+  "c101.txt": {
+    "bytes": 4221,
+    "sha256": "f5f47eeeef5a8e47ca322bb008868b1a90692b6fdb724ce36b82c7acb5fce9ce",
+    "archive": "righiniTOPTW2.zip"
+  },
+  "c102.txt": {
+    "bytes": 4202,
+    "sha256": "a5310fc5f20e8a09fb88a54cf794b86fbf0319c59c0a109a0217a46f5ae18088",
+    "archive": "righiniTOPTW2.zip"
+  },
+  "c103.txt": {
+    "bytes": 4186,
+    "sha256": "394bb1abc36d1024668603d6ded9ef2eb6e85e3186e226eae163e232cd679537",
+    "archive": "righiniTOPTW2.zip"
+  },
+  "c104.txt": {
+    "bytes": 4163,
+    "sha256": "931c01e136e690c05aeb9a62f7c4fcc095fa693e22ef67695abb19b3a548cc53",
+    "archive": "righiniTOPTW2.zip"
+  },
+  "c105.txt": {
+    "bytes": 4227,
+    "sha256": "f7a13dedc95c26b5219b3e52803bbcef2d247a43534260b9ced98984d95fd04f",
+    "archive": "righiniTOPTW2.zip"
+  },
+  "c106.txt": {
+    "bytes": 4216,
+    "sha256": "8b1779bfe8b2f07cd2a0340eb69c5465d8f6c9f0fb99d6e990dff4b9321e6354",
+    "archive": "righiniTOPTW2.zip"
+  },
+  "c107.txt": {
+    "bytes": 4231,
+    "sha256": "6dcf54844d6a91546bb1f221452b02d090b68abe74d75247c90f4ed97dd04750",
+    "archive": "righiniTOPTW2.zip"
+  },
+  "c108.txt": {
+    "bytes": 4225,
+    "sha256": "c455aa7ea03d7f30649af009f56dafbf1e0b3e269f957ce8a87d1c17428b2bd3",
+    "archive": "righiniTOPTW2.zip"
+  },
+  "c109.txt": {
+    "bytes": 4226,
+    "sha256": "60dde1aef61b54752b3ffde1abe758418d43b1ec78ad431b3ff5149ea842e5af",
+    "archive": "righiniTOPTW2.zip"
+  },
+  "r101.txt": {
+    "bytes": 4095,
+    "sha256": "47f0809d6de2402f53be0ae48c15996fc3b1c6c0753772c54e800a82d15a767c",
+    "archive": "righiniTOPTW2.zip"
+  },
+  "r102.txt": {
+    "bytes": 4074,
+    "sha256": "d7853685fe66882f3f7891322a7a27abfafe132c00053d1073dc785d4fb9e5e8",
+    "archive": "righiniTOPTW2.zip"
+  },
+  "r103.txt": {
+    "bytes": 4051,
+    "sha256": "f01b25944b69af1745bccebfc2ff94d5a971ddca0fce97ad8972ca9e9588f70e",
+    "archive": "righiniTOPTW2.zip"
+  },
+  "r104.txt": {
+    "bytes": 4026,
+    "sha256": "5e313fb51c4865a230c21bf4f34a817359b54780d7b7333dfb280a4c0596204e",
+    "archive": "righiniTOPTW2.zip"
+  },
+  "r105.txt": {
+    "bytes": 4097,
+    "sha256": "2a6de7b29edcd9223648e2c000be935e6aa8a595da8dca11d359086c221fed32",
+    "archive": "righiniTOPTW2.zip"
+  },
+  "r106.txt": {
+    "bytes": 4077,
+    "sha256": "7d67311db221bebd9bede24bec11f75b11429f22b97be1f6bd038fd80c71bbfe",
+    "archive": "righiniTOPTW2.zip"
+  },
+  "r107.txt": {
+    "bytes": 4053,
+    "sha256": "76fa4dc92f2642757a1820503dfc92bcddfdc37cf59acbfbc7a41f8befa5d1f2",
+    "archive": "righiniTOPTW2.zip"
+  },
+  "r108.txt": {
+    "bytes": 4028,
+    "sha256": "132886228d72123e0cd4e0427e035412e0b89aed7251a94df4f44bb1815985ef",
+    "archive": "righiniTOPTW2.zip"
+  },
+  "r109.txt": {
+    "bytes": 4114,
+    "sha256": "9e15edc9b52a8b87af5a0346ddacc7e32c8f8ca23b140ca42ee95b3f0e129b66",
+    "archive": "righiniTOPTW2.zip"
+  },
+  "r110.txt": {
+    "bytes": 4109,
+    "sha256": "b3e9827254ae990c83355cb2d8928d1c9db423c4e6c6a7fa56fdcd0e36f30bcb",
+    "archive": "righiniTOPTW2.zip"
+  },
+  "r111.txt": {
+    "bytes": 4107,
+    "sha256": "c0835b515535cd8929fceb6adb42360cb8796c08eb2ed64c2e60b7bdbd2cb308",
+    "archive": "righiniTOPTW2.zip"
+  },
+  "r112.txt": {
+    "bytes": 4101,
+    "sha256": "79cbcf598643322b88f9fda394798d077baa6e4deea839b3d264e76121e0f4fe",
+    "archive": "righiniTOPTW2.zip"
+  },
+  "rc101.txt": {
+    "bytes": 4117,
+    "sha256": "f4447a82fa1d42c2a3d7a4727b05a0cd7fb70eb4498310dc9c2c999be1950f00",
+    "archive": "righiniTOPTW2.zip"
+  },
+  "rc102.txt": {
+    "bytes": 4095,
+    "sha256": "83126dca5bbd85ff7fadfad1cf7367cf7ed75369df86a76366b6e5a88d5121c6",
+    "archive": "righiniTOPTW2.zip"
+  },
+  "rc103.txt": {
+    "bytes": 4068,
+    "sha256": "f4cee862725097a0869e85e4151abb2b5f938282d338ba3bbd853b096ec7204e",
+    "archive": "righiniTOPTW2.zip"
+  },
+  "rc104.txt": {
+    "bytes": 4042,
+    "sha256": "4920ef876a13ef37a7f6b915f3ac5720b548c952d3253b7ce491505caeaf2105",
+    "archive": "righiniTOPTW2.zip"
+  },
+  "rc105.txt": {
+    "bytes": 4127,
+    "sha256": "73d80c89bad9238c5eac242c8f331c15b893dcafe9c825e958c52ffe35ba338c",
+    "archive": "righiniTOPTW2.zip"
+  },
+  "rc106.txt": {
+    "bytes": 4130,
+    "sha256": "ff0020681b50688a4b5fc0a0d98b0392243b21f4b87db389ad86c8ef4f1694f7",
+    "archive": "righiniTOPTW2.zip"
+  },
+  "rc107.txt": {
+    "bytes": 4127,
+    "sha256": "0dbdcdc0a785e974ad3d2c0971979474b3c1e3e152efb60e05e31d4b615c2aa1",
+    "archive": "righiniTOPTW2.zip"
+  },
+  "rc108.txt": {
+    "bytes": 4121,
+    "sha256": "ac27c896ea7db256d103fdfb34ea2e959973e6fc3de3b8f34c1ff22c7e135064",
+    "archive": "righiniTOPTW2.zip"
+  },
+  "pr01.txt": {
+    "bytes": 2097,
+    "sha256": "75eb6d4a328ea9c1b15c738e8ea3281ac4daef0aac65c6478eb38b07980effd4",
+    "archive": "righiniTOPTW3.zip"
+  },
+  "pr02.txt": {
+    "bytes": 4105,
+    "sha256": "64ce08ea67285f805f921c908baddf50787392f6e1183d9166c524308e2593a7",
+    "archive": "righiniTOPTW3.zip"
+  },
+  "pr03.txt": {
+    "bytes": 6101,
+    "sha256": "2ba97db344d1878ed13d892d6930816273a3f204085e3501e4c7c3270360f694",
+    "archive": "righiniTOPTW3.zip"
+  },
+  "pr04.txt": {
+    "bytes": 8063,
+    "sha256": "e0ac5918cb5951c9ca7c2a7d0ba579ebebc15769364a0c96e0610d39ecaf3f01",
+    "archive": "righiniTOPTW3.zip"
+  },
+  "pr05.txt": {
+    "bytes": 10112,
+    "sha256": "aa1d0bf23f00babf13701d5581f2c1c9d89f01c3980bc42a83024ebcd389da7d",
+    "archive": "righiniTOPTW3.zip"
+  },
+  "pr06.txt": {
+    "bytes": 12121,
+    "sha256": "731b5d943baa204266fddafadde7be10cae62e3f83c81ddf58823edbbcd58315",
+    "archive": "righiniTOPTW3.zip"
+  },
+  "pr07.txt": {
+    "bytes": 3186,
+    "sha256": "ea7a57bd0540e999606ae54648a90a50a61c6b17cc19bf37bcff932a9dcea762",
+    "archive": "righiniTOPTW3.zip"
+  },
+  "pr08.txt": {
+    "bytes": 6357,
+    "sha256": "c27eccd0b3b34f445165c48c9c82be31ec26f42591bc0fbf254964b648b4eb78",
+    "archive": "righiniTOPTW3.zip"
+  },
+  "pr09.txt": {
+    "bytes": 9474,
+    "sha256": "729488f1285d4ae2670331ca0469177fbbb78489d9435140bb332c197172faf8",
+    "archive": "righiniTOPTW3.zip"
+  },
+  "pr10.txt": {
+    "bytes": 12648,
+    "sha256": "f2fb7e2b7144c61d9a330384922a3bbb1fd2509073a3e8d5b396964d6e23a9c8",
+    "archive": "righiniTOPTW3.zip"
+  },
+  "pr11.txt": {
+    "bytes": 2135,
+    "sha256": "9f66f32dbf1108bf38a18387d4040d74b570f2875db8034a956a4f16d1205075",
+    "archive": "MontemanniTOPTW2.zip"
+  },
+  "pr12.txt": {
+    "bytes": 4188,
+    "sha256": "7dbe737b673ef7bdbf9f1a511afbb48026687a8d1ce42a6c3025e077d24ee089",
+    "archive": "MontemanniTOPTW2.zip"
+  },
+  "pr13.txt": {
+    "bytes": 6370,
+    "sha256": "6cf5131fee8da2e3f1fc615338f0ed8c6288708f4b1a31194a3b2abb489f777c",
+    "archive": "MontemanniTOPTW2.zip"
+  },
+  "pr14.txt": {
+    "bytes": 8436,
+    "sha256": "3ee7849bfa7a0dec70eb5f706a45e3056750ad13ccac08e0da10ba28d18f25c0",
+    "archive": "MontemanniTOPTW2.zip"
+  },
+  "pr15.txt": {
+    "bytes": 10579,
+    "sha256": "2b0b8b5c3829523173ef60f4e00878573495588c5a2eacb1311bf4699b479a3f",
+    "archive": "MontemanniTOPTW2.zip"
+  },
+  "pr16.txt": {
+    "bytes": 12668,
+    "sha256": "e3a9b1bd768ab5d1ac833cc82757a4b5e163013c5d4ddd823a3e8b0b3ec651f2",
+    "archive": "MontemanniTOPTW2.zip"
+  },
+  "pr17.txt": {
+    "bytes": 3626,
+    "sha256": "dce6e19640ea7c01ff1b11e16d1d20a48a928d8507ed67b7c7f8ddd1c85f7caa",
+    "archive": "MontemanniTOPTW2.zip"
+  },
+  "pr18.txt": {
+    "bytes": 7251,
+    "sha256": "83f988cd9c9bb214c9b8764f040ea06d254839b0ee6256cf871871325b3ab843",
+    "archive": "MontemanniTOPTW2.zip"
+  },
+  "pr19.txt": {
+    "bytes": 10785,
+    "sha256": "706abd0017a50257b93447d37487f56e2b40ca98d5be804e07aff1eb2c686f53",
+    "archive": "MontemanniTOPTW2.zip"
+  },
+  "pr20.txt": {
+    "bytes": 14425,
+    "sha256": "7cc4ceb779cc6575795dd293e05aced7b2e67180eaf2644587aec4c02460c628",
+    "archive": "MontemanniTOPTW2.zip"
+  }
+}
